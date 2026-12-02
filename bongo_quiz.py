@@ -44,4 +44,4 @@ else:
     print("😂 Wewe unatoka wapi? Unahitaji kuhamia Bongo haraka!")
 
 print("")
-print("Tuma screenshot kwa rafiki yako, muone kama anakushinda! 📸")o
+print("Tuma screenshot kwa rafiki yako, muone kama anakushinda! 📸")
